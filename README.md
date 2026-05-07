@@ -14,3 +14,7 @@ This is my first project. I'm learning how developers work.
 - Git
 - GitHub
 - Pull requests
+
+## Fun fact
+
+I once ate ten tacos in one sitting.
